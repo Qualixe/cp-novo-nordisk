@@ -1,0 +1,142 @@
+/* hero section css start */
+.hero-section {
+    background-image: url("../images/hero-banner2.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.hero-wrapper {
+    position: relative;
+}
+
+.hero-wrapper video {
+    display: flex;
+    object-fit: cover;
+}
+
+.hero-wrapper .overlay {
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+.hero-wrapper .overlay .container {
+    height: 100%;
+}
+
+.hero-content-inner {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    height: 100%;
+    width: 100%;
+    padding: 100px 0;
+}
+
+.hero-content {
+    text-align: center;
+    max-width: 740px;
+}
+
+.hero-heading {
+    font-weight: 700;
+    font-size: 60px;
+    line-height: 74px;
+    width: 100%;
+    text-transform: capitalize;
+    text-shadow: 5px 3px 6px rgb(255 255 255 / 70%);
+}
+
+.hero-text {
+    margin: 16px 0 0 0;
+    font-size: 20px;
+    line-height: 33px;
+    font-weight: 600;
+    color: var(--white);
+}
+
+.hero-btn {
+    margin: 24px 0 0 0;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-btn .primary-btn {
+    box-shadow: 0px 10px 15px 0px #0000001A;
+}
+
+/* hero section css end */
+
+@media only screen and (max-width:992px) {
+
+    /* hero section css start */
+    .hero-wrapper {
+        position: relative;
+        height: 700px;
+    }
+
+    .hero-text {
+        max-width: 100%;
+    }
+
+    .hero-btn {
+        margin: 16px 0 0 0;
+        justify-content: center;
+    }
+
+    /* hero section css end */
+}
+
+@media only screen and (max-width: 767px) {
+
+    /* hero section css start */
+    .hero-heading {
+        font-size: 38px;
+        line-height: 46px;
+    }
+
+    .hero-sub-heading {
+        font-size: 26px;
+        line-height: 30px;
+    }
+
+    /* hero section css end */
+}
+
+@media only screen and (max-width: 575px) {
+
+    /* hero section css start */
+    .hero-wrapper {
+        height: 500px;
+    }
+
+    .hero-content-inner {
+        padding: 50px 0;
+    }
+
+    .hero-heading {
+        font-size: 30px;
+        line-height: 38px;
+    }
+
+    .hero-sub-heading {
+        font-size: 22px;
+        line-height: 26px;
+    }
+
+    .hero-text {
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .hero-btn {
+        flex-wrap: wrap;
+    }
+
+    /* hero section css end */
+}

@@ -129,6 +129,10 @@
 @media only screen and (max-width: 575px) {
 
     /* img-text-section css start */
+    .img-text-section {
+        border-top: 10px solid var(--brand-color);
+    }
+
     .img-text-content-title {
         font-size: 26px;
         max-width: 304px;
@@ -157,6 +161,7 @@
 
     .img-text-content .btn {
         margin: 20px 0 0 0;
+        padding: 15px 20px;
     }
 
     /* img-text-section css end */

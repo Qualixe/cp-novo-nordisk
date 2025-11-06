@@ -76,5 +76,11 @@ $(function () {
 });
 // btn js ---
 
+// video player js start....
+new VenoBox({
+	selector: '.video-play-btn',
+});
+// video player js end....
+
 // content animation--
 new WOW().init();

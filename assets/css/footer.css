@@ -1,0 +1,94 @@
+/* footer css start */
+.footer-section {
+    background: var(--brand-color);
+}
+
+.footer-items {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.footer-item-title {
+    color: var(--white);
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 28px;
+    margin: 0 0 20px 0;
+    text-transform: capitalize;
+}
+
+.footer-item-list li {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin: 0 0 16px 0;
+}
+
+.footer-item-list li:last-child {
+    margin: 0;
+}
+
+.footer-item-list li .icon {
+    display: flex;
+}
+
+.footer-item-list li a {
+    color: var(--white);
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.footer-item-list li a:hover {
+    text-decoration: underline;
+}
+
+.social-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.social-links li a {
+    display: flex;
+}
+
+/* footer css end */
+
+@media only screen and (max-width: 575px) {
+
+    /* footer css start */
+    .footer-items {
+        gap: 40px;
+        flex-direction: column;
+    }
+
+    .footer-item-title {
+        font-size: 20px;
+        line-height: 26px;
+    }
+
+    .footer-item-list li {
+        gap: 8px;
+    }
+
+    .footer-item-list li .icon svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .footer-item-list li a {
+        font-size: 14px;
+        font-weight: 500;
+    }
+
+    .social-links {
+        gap: 10px;
+    }
+
+    .social-links li a svg {
+        height: 24px;
+    }
+
+    /* footer css end */
+}
